@@ -65,3 +65,12 @@ These buttons can be used to examine the graph and save it to a computer.
 ![](http://i1381.photobucket.com/albums/ah217/sandra_karlsten/man_button5_zpsf3cc6dec.png) : Click to adjust the size of the subplot (plot space) inside the figure window. 
 
 ![](http://i1381.photobucket.com/albums/ah217/sandra_karlsten/man_button6_zpsc138b76c.png) : Save graph.
+
+
+
+Individual contigs can be highlighted in the plot, as shown in the picture below:
+
+![](http://i1381.photobucket.com/albums/ah217/sandra_karlsten/photobucket_ctrl_zpsii7rlmaf.png)
+
+To remove the highlighting and the text describing that contig, press 'Ctrl'.
+It is possible to save the plot as an image file either with or without the highlighting. 
